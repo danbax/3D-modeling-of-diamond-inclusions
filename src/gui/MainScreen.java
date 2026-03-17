@@ -35,7 +35,6 @@ public class MainScreen extends GUIcontroller implements Initializable  {
 	@FXML private Text folderText = new Text();
 	@FXML private Text NumberOfImages = new Text();
 	
-	@FXML private Button selectImagesFolder;
 	Stage thisStage;
 	Settings settings;
 	String folderPath;

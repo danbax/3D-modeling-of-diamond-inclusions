@@ -16,14 +16,14 @@ import javafx.scene.image.PixelReader;
 import javafx.scene.image.PixelWriter;
 import javafx.scene.image.WritableImage;
 import javafx.scene.paint.Color;
-import javafx.scene.text.Text;
+
 import javafx.stage.Stage;
 import gui.GUIcontroller;
 
 public class Results extends GUIcontroller  {
 	@FXML private ImageView diamondImage = new ImageView();
 	@FXML private Slider sliderImages = new Slider();
-	@FXML private Text AppName;
+
 	
 	
 	Stage thisStage;

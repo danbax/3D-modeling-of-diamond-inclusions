@@ -24,7 +24,7 @@
 	                              <Image url="@/images/diamond.png" />
 	                           </image>
 	                        </ImageView>
-	                        <Text fx:id="AppName" layoutX="222.0" layoutY="84.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Results">
+	                        <Text layoutX="222.0" layoutY="84.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Results">
 	                           <font>
 	                              <Font size="40.0" />
 	                           </font>

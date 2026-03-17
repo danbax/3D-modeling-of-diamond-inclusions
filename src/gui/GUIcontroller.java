@@ -5,15 +5,13 @@ import java.net.URL;
 import java.util.ResourceBundle;
 
 
-import javafx.application.Application;
 import javafx.application.Platform;
 import javafx.fxml.FXMLLoader;
-import javafx.fxml.Initializable;
 import javafx.scene.Scene;
 import javafx.scene.layout.Pane;
 import javafx.stage.Stage;
 
-public class GUIcontroller extends Application implements Initializable {
+public class GUIcontroller {
 	private static Scene currentScene;
 	private  Stage primaryStage;
 	private  static Stage currentStage;
@@ -77,18 +75,6 @@ public class GUIcontroller extends Application implements Initializable {
 
 	public static void setCurrentStage(Stage currentStage) {
 		GUIcontroller.currentStage = currentStage;
-	}
-
-	@Override
-	public void initialize(URL arg0, ResourceBundle arg1) {
-		// TODO Auto-generated method stub
-		
-	}
-
-	@Override
-	public void start(Stage primaryStage) throws Exception {
-		// TODO Auto-generated method stub
-		
 	}
 	
 }

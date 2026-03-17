@@ -20,7 +20,9 @@ import javafx.scene.text.Text;
 import javafx.stage.Stage;
 import gui.GUIcontroller;
 
-public class Results extends GUIcontroller  {
+import javafx.fxml.Initializable;
+
+public class Results extends GUIcontroller implements Initializable {
 	@FXML private ImageView diamondImage = new ImageView();
 	@FXML private Slider sliderImages = new Slider();
 	@FXML private Text AppName;

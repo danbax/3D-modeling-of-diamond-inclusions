@@ -7,6 +7,8 @@ import java.io.IOException;
 import java.net.URL;
 import java.util.ArrayList;
 import java.util.ResourceBundle;
+import java.util.logging.Level;
+import java.util.logging.Logger;
 
 import org.json.JSONException;
 
@@ -31,6 +33,8 @@ import javafx.stage.Stage;
 import helper.ImagesLoader;
 
 public class MainScreen extends GUIcontroller implements Initializable  {
+	private static final Logger LOGGER = Logger.getLogger(MainScreen.class.getName());
+
 	@FXML private Text AppName = new Text();
 	@FXML private Text folderText = new Text();
 	@FXML private Text NumberOfImages = new Text();
@@ -123,11 +127,9 @@ public class MainScreen extends GUIcontroller implements Initializable  {
 				settings = new Settings();
 				folderLocation = settings.getFolderLocation();
 			} catch (IOException e1) {
-				// TODO Auto-generated catch block
-				e1.printStackTrace();
+				LOGGER.log(Level.SEVERE, "Failed to load settings file or get folder location", e1);
 			} catch (JSONException e) {
-				// TODO Auto-generated catch block
-				e.printStackTrace();
+				LOGGER.log(Level.SEVERE, "Failed to parse settings JSON when getting folder location", e);
 			}
 			
 			if(folderLocation != null) {

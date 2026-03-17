@@ -47,7 +47,8 @@ public class ImagesLoader {
                     imagesArray.add(img);
                     
                 } catch (final IOException e) {
-                    // handle errors here
+					System.err.println("Error reading image file: " + f.getName());
+					e.printStackTrace();
                 }
             }
             return imagesArray;

@@ -20,10 +20,6 @@ public class GUIcontroller extends Application implements Initializable {
 	private  FXMLLoader loader;
 	private  Pane root;
 	
-	public GUIcontroller(){
-		
-	}
-	
 	/*
 	 * Loads FXML scene
 	 */

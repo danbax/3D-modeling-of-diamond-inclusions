@@ -5,7 +5,6 @@ import java.net.URL;
 import java.util.ArrayList;
 import java.util.ResourceBundle;
 
-import helper.Settings;
 import javafx.embed.swing.SwingFXUtils;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
@@ -27,7 +26,6 @@ public class Results extends GUIcontroller  {
 	
 	
 	Stage thisStage;
-	Settings settings;
 	String folderPath;
 	
 	public void create3dModel(ActionEvent event) throws Exception {

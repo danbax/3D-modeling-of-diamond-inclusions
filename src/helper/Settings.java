@@ -12,15 +12,15 @@ import org.json.*;
 public class Settings
 {
 	private String settingsString;
-	private String settingsFolderLocation = "C:\\diamondsModelingData";
+	private String settingsFolderLocation = System.getProperty("user.home") + File.separator + "diamondsModelingData";
 	private String settingsFileName = "settings.json";
-    String basicData = "{\"numberOfImages\":0,\"imagesFolder\":\"C:/\"}";
+    String basicData = "{\"numberOfImages\":0,\"imagesFolder\":\"" + System.getProperty("user.home").replace("\\", "\\\\") + "\"}";
 	
 	public Settings() throws IOException {
 		settingsString = "";
 		File myDir = new File(settingsFolderLocation); 
 		myDir.mkdir(); 
-		File myFile = new File(settingsFolderLocation + "\\" + settingsFileName); 
+		File myFile = new File(settingsFolderLocation + File.separator + settingsFileName);
 		myFile.createNewFile(); 
 	}
 
@@ -28,7 +28,7 @@ public class Settings
 	public String getSettingString() throws IOException {
 		 // pass the path to the file as a parameter 
 		
-	    File settingsFile = new File(settingsFolderLocation + "\\" + settingsFileName); 
+	    File settingsFile = new File(settingsFolderLocation + File.separator + settingsFileName);
 	
 	    Scanner sc = new Scanner(settingsFile); 
 	  
@@ -49,7 +49,7 @@ public class Settings
 	
 	// overwrite settings.json content
 	public void putSettingsString(String settings) throws IOException {
-		File settingsFile = new File(settingsFolderLocation + "\\" + settingsFileName); 
+		File settingsFile = new File(settingsFolderLocation + File.separator + settingsFileName);
 		
 		if (settingsFile.exists() && settingsFile.isFile())
 			settingsFile.delete();
@@ -86,4 +86,3 @@ public class Settings
 	}
 
 }
-

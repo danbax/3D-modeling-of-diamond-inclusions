@@ -40,13 +40,11 @@ public class Results extends GUIcontroller  {
 		
 			// showing images in image view
 			ArrayList<BufferedImage> imagesArray = helper.ImagesLoader.imagesArray;
-		 	for(int i=0;i<imagesArray.size();i++){
-		 	
-		 		BufferedImage img = imagesArray.get(i);
-		 		Image card = SwingFXUtils.toFXImage(img, null );
-		 		diamondImage.setImage(card);
-		 		
-		 	}
+			if (imagesArray != null && !imagesArray.isEmpty()) {
+				BufferedImage img = imagesArray.get(imagesArray.size() - 1);
+				Image card = SwingFXUtils.toFXImage(img, null);
+				diamondImage.setImage(card);
+			}
 
 		 	sliderImages.setMin(0);
 		 	sliderImages.setMax(imagesArray.size());
